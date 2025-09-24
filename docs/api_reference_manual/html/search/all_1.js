@@ -1,0 +1,19 @@
+var searchData=
+[
+  ['cy_5fbuffer_5fpool_5fcreate_0',['cy_buffer_pool_create',['../group__group__buffer__pool__functions.html#gaf6098c6c8b788fc6acf84463998f33e2',1,'cy_buffer_pool.h']]],
+  ['cy_5fbuffer_5fpool_5fdelete_1',['cy_buffer_pool_delete',['../group__group__buffer__pool__functions.html#gae9ca44706d978a97711de926551ef770',1,'cy_buffer_pool.h']]],
+  ['cy_5fbuffer_5fpool_5ffree_2',['cy_buffer_pool_free',['../group__group__buffer__pool__functions.html#ga78de6e5c9ff9adf1d4bfb0dc9c677f57',1,'cy_buffer_pool.h']]],
+  ['cy_5fbuffer_5fpool_5fget_3',['cy_buffer_pool_get',['../group__group__buffer__pool__functions.html#ga9a8b74e4286fc83b1f15562e73688419',1,'cy_buffer_pool.h']]],
+  ['cy_5fbuffer_5fpool_5fget_5fstats_4',['cy_buffer_pool_get_stats',['../group__group__buffer__pool__functions.html#ga912967ddc7b4910f04153d084e641f15',1,'cy_buffer_pool.h']]],
+  ['cy_5fbuffer_5fpool_5fhandle_5',['cy_buffer_pool_handle',['../group__group__buffer__pool__typedefs.html#gafcd2b6db7d7f03e50e5520ccdbee30c9',1,'cy_buffer_pool.h']]],
+  ['cy_5fbuffer_5fpool_5fnotification_5fcallback_5ft_6',['cy_buffer_pool_notification_callback_t',['../group__group__buffer__pool__typedefs.html#ga8cbbead5b4071a48088633cf0475c878',1,'cy_buffer_pool.h']]],
+  ['cy_5fbuffer_5fpool_5fparams_5ft_7',['cy_buffer_pool_params_t',['../structcy__buffer__pool__params__t.html',1,'']]],
+  ['cy_5fbuffer_5fpool_5fregister_5fcallback_8',['cy_buffer_pool_register_callback',['../group__group__buffer__pool__functions.html#ga57b62807d79f014cf38f716747bd5226',1,'cy_buffer_pool.h']]],
+  ['cy_5fbuffer_5fpool_5fstats_5ft_9',['cy_buffer_pool_stats_t',['../structcy__buffer__pool__stats__t.html',1,'']]],
+  ['cy_5fbuffer_5ft_10',['cy_buffer_t',['../group__group__buffer__pool__typedefs.html#ga964dee0c4dc51ec05b34dc331cf3f1e3',1,'cy_buffer_pool.h']]],
+  ['cy_5frslt_5fbuffer_5fpool_5fbad_5farg_11',['CY_RSLT_BUFFER_POOL_BAD_ARG',['../group__group__buffer__pool__results.html#ga4746611697d01dbcf3c8a51159037866',1,'cy_buffer_pool_errors.h']]],
+  ['cy_5frslt_5fbuffer_5fpool_5fbuffer_5fnot_5favailable_12',['CY_RSLT_BUFFER_POOL_BUFFER_NOT_AVAILABLE',['../group__group__buffer__pool__results.html#gafcdb03ab45fcc3b8d5fadd1a101308a6',1,'cy_buffer_pool_errors.h']]],
+  ['cy_5frslt_5fbuffer_5fpool_5ferr_5fbase_13',['CY_RSLT_BUFFER_POOL_ERR_BASE',['../group__group__buffer__pool__results.html#ga0a8c1b8834a7ffefaafe698f76a89b28',1,'cy_buffer_pool_errors.h']]],
+  ['cy_5frslt_5fbuffer_5fpool_5fgeneric_5ferror_14',['CY_RSLT_BUFFER_POOL_GENERIC_ERROR',['../group__group__buffer__pool__results.html#ga13e5bc212fd0b1e3a82ded96dbd7b2b2',1,'cy_buffer_pool_errors.h']]],
+  ['cy_5frslt_5fbuffer_5fpool_5fout_5fof_5fmemory_15',['CY_RSLT_BUFFER_POOL_OUT_OF_MEMORY',['../group__group__buffer__pool__results.html#ga0bc613196e32d7a3533e804b7eeda706',1,'cy_buffer_pool_errors.h']]]
+];
